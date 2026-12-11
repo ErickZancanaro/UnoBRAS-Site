@@ -1,82 +1,174 @@
-.landiv { /* container das divs */
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-    width: 100%;
-    margin: 4rem 0 2rem 0;
+* {
     box-sizing: border-box;
-    border-radius: 20px;
-    justify-content: center;
-    align-content: center;
-    align-items: center;
 }
 
-.land1 { /* formatação padrão dos tópicos */
+header.container {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgb(30, 32, 34);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.landiv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    width: 100%;
+    margin: 24px 0 40px 0;
+    padding: 0 15px;
+    border-radius: 12px;
+}
+
+.land1 {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    width: 60%;
-    height: 5rem;
-    margin-bottom: 2rem;
-    padding: 3rem;
-    box-sizing: border-box;
-    border-radius: 0.5rem;
-    border: 2px solid rgb(0, 0, 0);
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    min-height: 90px;
+    padding: 24px 28px;
+    border: 2px solid rgb(15, 153, 121);
+    border-radius: 10px;
     color: rgb(255, 255, 255);
-    background-color: rgb(15, 153, 121);
+    background-color: rgb(58, 58, 58);
     overflow: hidden;
-    transition: 0.3s ease-in; 
-}
-
-.txt {
-    font-size: 0rem;
-    transition: 0.3s ease;
-}
-
-.background1 { /* imagem 1 */
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: left;
-    margin-bottom: 9rem;
-    width: 100%;
-    height: 400px;
-    background: url('https://midia.frm.org.br/drupal/public/styles/iwc_banner_internas_2000x384_webp/public/media/hero/2025-04/pexels-mikhail-nilov-9242833.jpg.webp?VersionId=DfHAjQdf8zKCyEfGhsFyYL_qgB08JHsD&itok=mpUQSe3t') no-repeat;
-}
-
-.background2 { /* imagem 2 */
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: left;
-    width: 100%;
-    height: 400px;
-    background: url('https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2025/11/arduino-uno-q-1.jpg?q=49&fit=crop&w=1600&h=900&dpr=2') no-repeat;
-}
-
-.txtdeffw { /* txt só que branco */
-    padding-left: 3rem;
-    font-size: 2rem;
-    text-decoration: none;
-    color: rgb(255, 255, 255);
-    transition: 0.6s ease;
-}
-
-/* HOVERS */
-
-.txtdeffw:hover {
-    font-size: 2.5rem;
-    padding-left: 4rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .land1:hover {
-    height: 11rem;
-    border: rgb(0, 81, 62);
+    transform: translateY(-4px);
+    border-color: rgb(21, 255, 0);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.5);
+}
+
+.txt {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: rgb(235, 235, 235);
+    max-height: 120px;
+    overflow: hidden;
+    transition: max-height 0.45s ease, color 0.3s ease;
 }
 
 .land1:hover .txt {
-    margin-top: 1rem;
-    font-size: 1.1rem;
+    max-height: 800px;
+    color: rgb(255, 255, 255);
 }
 
+.background1,
+.background2 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    width: 100%;
+    height: 380px;
+    padding: 24px;
+    border: 2px solid rgb(15, 153, 121);
+    border-radius: 12px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.background1 {
+    margin-bottom: 32px;
+    background-image: linear-gradient(rgba(10, 14, 24, 0.65), rgba(10, 14, 24, 0.65)),
+        url('https://midia.frm.org.br/drupal/public/styles/iwc_banner_internas_2000x384_webp/public/media/hero/2025-04/pexels-mikhail-nilov-9242833.jpg.webp?VersionId=DfHAjQdf8zKCyEfGhsFyYL_qgB08JHsD&itok=mpUQSe3t');
+}
+
+.background2 {
+    background-image: linear-gradient(rgba(10, 14, 24, 0.65), rgba(10, 14, 24, 0.65)),
+        url('https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2025/11/arduino-uno-q-1.jpg?q=49&fit=crop&w=1600&h=900&dpr=2');
+}
+
+.background1:hover,
+.background2:hover {
+    border-color: rgb(21, 255, 0);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
+}
+
+.txtdeffw {
+    padding-left: 16px;
+    padding-bottom: 40px;
+    font-size: 3rem;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.75);
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.txtdeffw:hover {
+    transform: translateX(8px);
+    color: rgb(21, 255, 150);
+}
+
+.txtholder {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+}
+
+.txticon {
+    font-family: 'Academy', sans-serif;
+    border-radius: 12px;
+    font-size: 1.75rem;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 10px 18px;
+    border: 2px solid rgb(15, 153, 121);
+    background: radial-gradient(circle, rgb(0, 2, 20), rgb(17, 0, 92));
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.txticon:hover {
+    transform: translateY(-4px) scale(1.03);
+    border-color: rgb(21, 255, 0);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+@media (max-width: 800px) {
+    .background1,
+    .background2 {
+        height: 280px;
+        padding: 16px;
+    }
+
+    .txtdeffw {
+        font-size: 1.4rem;
+        padding-left: 8px;
+    }
+
+    .txticon {
+        font-size: 1.3rem;
+        padding: 8px 14px;
+    }
+
+    .txt {
+        max-height: none;
+        overflow: visible;
+    }
+}
+
+@media (max-width: 550px) {
+    .landiv {
+        padding: 0 10px;
+        gap: 20px;
+    }
+
+    .land1 {
+        padding: 18px;
+    }
+}

@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UnoBras.com</title>
+    <link rel="icon" type="image/png" href="../assets/siteIcon/unobrasicon.png">
     <link rel="stylesheet" href="../css/header.css">
     <link rel="stylesheet" href="../css/page5.css">
 </head>
@@ -18,7 +19,7 @@
      <nav id="nav">
                 <a href="../../index.html" class="ABNT">HOME</a>
                 <a href="../pages/page2.html" class="ABNT">ARDUINO UNO</a>
-                <a href="../pages/page3.html" class="ABNT">ARDUINO ASSETS</a>
+                <a href="../pages/page3.html" class="ABNT">ASSETS</a>
                 <a href="../pages/page4.html" class="ABNT">SETUP C++</a>
                 <a href="" class="ABNT" style="text-decoration: underline;">BIBLIOTECAS</a>
      </nav>
@@ -33,11 +34,13 @@
 
     <section>
         <p class="simpletxt">Bibliotecas Úteis: Integrações de comandos facultativos no código para uso 
-            de algum componente ou função. No C++ (ARDUINO) elas sempre são acompanhadas por um "#include".
+            de algum componente ou função. No CPP elas sempre são acompanhadas por um "#include" e terminam em ".h".
         </p>
         <p class="simpletxt">No Arduíno, muitas bibliotecas ja vem integradas no código e não precisam
             ser chamadas, como o buzzer, por exemplo. Contudo, grande parte dos assets precisam que suas bibliotecas
-            úteis sejam inseridas.
+            úteis sejam inseridas e em alguns casos baixadas. Para a programação, inserção de bibliotecas e testes com microcontroladores usa-se
+            especialmente a <a href="https://www.arduino.cc/en/software/">Arduino IDE</a>, uma ferramenta destinada para tudo isso, onde você pode programar qualquer tipo de placa, como Arduino, ESP32, 
+            etc.
         </p>
     </section>
 
@@ -45,42 +48,44 @@
         <h1 id="title">COMPONENTES E SUAS BIBLIOTECAS:</h1>
     </section>
 
+    <section class="lands">
         <section class="land">
-                <h1>Servo Motor</h1>
-                <article class="ex">
-                    <p>
-                        Setup: <br>
-                        #include < Servo.h > <br>
-                        <br>
-                        Comandos: <br>
-                        <ol>
-                            <li>Servo n; // sendo n o nome que você quer dar para o servo;</li>
-                            <li>servo.attach // pino;</li>
-                            <li>servo.write // rotação;</li>
-                        </ol>
-                    </p>
-                </article>
+            <h1>Servo Motor</h1>
+            <article class="ex">
+                <p>
+                    Setup: <br>
+                    #include &lt;Servo.h&gt; <br>
+                    <br>
+                    Comandos: <br>
+                    <ol>
+                        <li>Servo n; // sendo n o nome que você quer dar para o servo;</li>
+                        <li>servo.attach // pino;</li>
+                        <li>servo.write // rotação;</li>
+                    </ol>
+                </p>
+            </article>
         </section>
 
         <section class="land">
-                <h1>Display LCD</h1>
-                <article class="ex">
-                    <p>
-                        Setup: <br>
-                        #include < LiquidCrystal_I2C.h > <br>
-                        <br>
-                        Comandos: <br>
-                        <ol>
-                            <li>LiquidCrystal_I2C lcd(0x27, 16, 2) // Define a resolução;</li>
-                            <li>lcd.init() // chama o lcd;</li>
-                            <li>lcd.backlight() // ativa os leds;</li>
-                            <li>lcd.setCursor(X, Y) // X = quantos slots serão pulados até o texto começar e Y = linha do texto;</li>
-                            <li>lcd.print("Texto") // O que aparecerá no display;</li>
-                            <li>lcd.clear() // limpa a mensagem;</li>
-                        </ol>
-                    </p>
-                </article>
+            <h1>Display LCD</h1>
+            <article class="ex">
+                <p>
+                    Setup: <br>
+                    #include &lt;LiquidCrystal_I2C.h&gt; <br>
+                    <br>
+                    Comandos: <br>
+                    <ol>
+                        <li>LiquidCrystal_I2C lcd(0x27, 16, 2) // Define a resolução;</li>
+                        <li>lcd.init() // chama o lcd;</li>
+                        <li>lcd.backlight() // ativa os leds;</li>
+                        <li>lcd.setCursor(X, Y) // X = quantos slots serão pulados até o texto começar e Y = linha do texto;</li>
+                        <li>lcd.print("Texto") // O que aparecerá no display;</li>
+                        <li>lcd.clear() // limpa a mensagem;</li>
+                    </ol>
+                </p>
+            </article>
         </section>
+    </section>
 
     </section>
 
@@ -105,7 +110,7 @@
                     <br>
                     <li><a href="../pages/page2.html" class="guide">Sobre Arduino UNO</a></li>
                     <br>
-                    <li><a href="../pages/page3.html" class="guide">Componentes externos para Arduino</a></li>
+                    <li><a href="../pages/page3.html" class="guide">Componentes eletrônicos</a></li>
                     <br>
                     <li><a href="../pages/page4.html" class="guide">Estrutura de código do Arduino</a></li>
                     <br>
